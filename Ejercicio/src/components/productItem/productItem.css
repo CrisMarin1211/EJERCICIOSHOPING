@@ -1,0 +1,55 @@
+.product-item {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 15px;
+  margin: 10px;
+  text-align: center;
+  background-color: #fff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.product-item img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+
+.product-item h3 {
+  margin: 10px 0;
+  font-size: 1.2rem;
+  color: blue;
+}
+
+.product-item p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.product-item b {
+  color: #222;
+  font-size: 1.1rem;
+}
+
+.product-item button {
+  margin-top: 10px;
+  padding: 8px 12px;
+  background-color: blue;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s ease;
+}
+
+.product-item button:hover {
+  background-color: #218838;
+}
